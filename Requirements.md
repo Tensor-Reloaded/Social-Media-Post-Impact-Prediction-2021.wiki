@@ -1,4 +1,4 @@
-## Web application (we consider the option of converting the application into a plugin)
+Web application (we consider the option of converting the application into a plugin)
 
 ## Actors
 * unauthenticated user
