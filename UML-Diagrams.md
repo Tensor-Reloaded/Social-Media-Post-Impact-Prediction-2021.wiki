@@ -27,3 +27,6 @@
 
 ### Prediction
 ![Prediction Class Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/PredictionClassDiagram.png)
+
+### Predictions Management
+![Predictions Management Class Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/PredictionsManagementClassDiagram.png)
