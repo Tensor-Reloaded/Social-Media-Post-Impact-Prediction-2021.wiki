@@ -7,3 +7,11 @@
 
 ## Account Management Use Case Diagram
 ![Account Management Use Case Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/account_usecase.png)
+
+
+## Prediction Use-Case Diagram
+![Prediction Use-Case Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/Prediction_Use-Case.svg)
+
+
+## Prediction Management Use-Case Diagram
+![Prediction Management Use-Case Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/Prediction_Management_Use-Case.svg)
