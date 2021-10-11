@@ -5,3 +5,5 @@
 ![Prediction Class Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/PredictionClassDiagram.png)
 
 
+## Account Management Use Case Diagram
+![Account Management Use Case Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/PredictionClassDiagram.png)
