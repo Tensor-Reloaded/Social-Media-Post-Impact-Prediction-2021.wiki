@@ -30,3 +30,9 @@
 
 ### Predictions Management
 ![Predictions Management Class Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/PredictionsManagementClassDiagram.png)
+
+### Account Management
+![Account Management Class Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/AccountMgmtASET.png)
+
+### Application Orchestration
+![Application Orchestration Class Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/OrchestrationClassDiagram.png)
