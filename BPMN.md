@@ -1,6 +1,13 @@
-This page contains BPMN Diagrams
-
-
 # AI - BPMN Diagram
 ![AI - BPMN Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/BPMN/AI_BPMN_Diagram.svg)
+
+# Predictions management service
+
+## Get predictions
+
+![Get predictions - BPMN Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/BPMN/Predictions-Management-getAll-BPMN.svg)
+
+## Delete prediction
+
+![Delete prediction - BPMN Diagram](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/BPMN/Predictions-Management-remove-BPMN.svg)
 
