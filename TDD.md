@@ -1,5 +1,3 @@
-TDD images
-
 # [AI] Tweet Text Sanitization Component
 
 ## First Iteration - Tests Failing
@@ -16,3 +14,17 @@ TDD images
 
 ## Second Iteration - Implementaion & Tests Passing
 ![Second Iteration - Implementaion & Tests Passing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/AI_SecondIteration_SecondImage.JPG)
+
+# Predictions Management UI
+
+## First Iteration - Tests Failing
+![First Iteration - Tests Failing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/predictions-management-service-ui/first-iteration-failing-tests.png)
+
+## First Iteration - Tests Passing
+![First Iteration - Tests Passing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/predictions-management-service-ui/first-iteration-passing-tests.png)
+
+## Second Iteration - Tests Failing
+![Second Iteration - Tests Failing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/predictions-management-service-ui/second-iteration-failing-tests.png)
+
+## Second Iteration - Tests Passing
+![Second Iteration - Tests Passing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/predictions-management-service-ui/second-iteration-passing-tests.png)
