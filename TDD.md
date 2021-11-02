@@ -42,13 +42,13 @@
 # Prediction Service UI
 
 ## First Iteration - Tests Failing
-![First Iteration - Tests Failing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/prediction-service-ui/first-iteration-failing-tests.png)
+![First Iteration - Tests Failing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/prediction-service-ui/first_iteration_failing_tests.png)
 
 ## First Iteration - Tests Passing
-![First Iteration - Tests Passing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/prediction-service-ui/first-iteration-passing-tests.png)
+![First Iteration - Tests Passing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/prediction-service-ui/first_iteration_passing_tests.png)
 
 ## Second Iteration - Tests Failing
-![Second Iteration - Tests Failing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/prediction-service-ui/second-iteration-failing-tests.png)
+![Second Iteration - Tests Failing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/prediction-service-ui/second_iteration_failing_tests.png)
 
 ## Second Iteration - Tests Passing
-![Second Iteration - Tests Passing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/prediction-service-ui/second-iteration-passing-tests.png)
+![Second Iteration - Tests Passing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/prediction-service-ui/second_iteration_passing_tests.png)
