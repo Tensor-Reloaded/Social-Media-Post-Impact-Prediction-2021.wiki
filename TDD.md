@@ -28,3 +28,12 @@
 
 ## Second Iteration - Tests Passing
 ![Second Iteration - Tests Passing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/predictions-management-service-ui/second-iteration-passing-tests.png)
+
+
+# Predictions Management Service
+
+## First Iteration - Tests Failing
+![First Iteration - Tests Failing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/predictions-management-service/firstIteration_failing.jpg)
+
+## First Iteration - Tests Passing
+![First Iteration - Tests Passing](https://github.com/Tensor-Reloaded/Social-Media-Post-Impact-Prediction/blob/docs/docs/img/TDD/predictions-management-service/firstiteration_passing.jpg)
